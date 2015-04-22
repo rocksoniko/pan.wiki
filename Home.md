@@ -1,4 +1,4 @@
-<!-- Button trigger modal -->
+`<!-- Button trigger modal -->
 <div class="col-xs-6 col-md-3">
 	<a data-toggle="modal" data-target="#gal3" class="thumbnail">
 		<span class="overlay"></span>
@@ -15,4 +15,4 @@
 			<img  class="img-responsive" src="img/pics/FotoGrande.jpg" alt="">
 		</div>
 	</div>
-</div>
+</div>`
